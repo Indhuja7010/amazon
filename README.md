@@ -9,3 +9,4 @@ dress
 shoe
 belt
 makeup
+slippers
