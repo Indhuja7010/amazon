@@ -10,3 +10,4 @@ shoe
 belt
 makeup
 slippers
+diary product
