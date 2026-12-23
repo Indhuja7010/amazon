@@ -8,3 +8,4 @@ product
 dress
 shoe
 belt
+makeup
