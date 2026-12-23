@@ -7,3 +7,4 @@ delivery
 product
 dress
 shoe
+belt
