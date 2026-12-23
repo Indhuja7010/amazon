@@ -11,3 +11,4 @@ belt
 makeup
 slippers
 diary product
+gadgets
