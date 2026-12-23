@@ -4,4 +4,4 @@ data
 object
 account
 delivery
-products
+product
